@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.log
+*.db
+*.sqlite3
+
+# Frontend
+node_modules/
+dist/
+build/
+.DS_Store
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 权重文件（根据需求选择是否忽略，如果文件太大建议忽略）
+*.pt
+*.onnx
+*.engine
+*.pth
+
+# 配置文件（如果含敏感信息）
+config/local.yaml
+
+# 注册表数据
+model_registry.json

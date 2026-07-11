@@ -1,0 +1,12 @@
+model:
+  version: "v8"
+  task: "pose"
+  default_weights: "yolov8n-pose.pt"
+  metadata:
+    class_names: ["person"]  # 姿态通常只有 person
+  postprocess:
+    adapter_module: "core.adapters.yolo_pose_adapter"
+    adapter_function: "postprocess_yolov8_pose"
+  fallback:
+    - backend: "torch"
+      weights: "yolov8n-pose.pt"
